@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+project(smart_home C)
+enable_testing()
+add_executable(test_light test_light.c light.c)
+add_test(NAME light COMMAND test_light)
+add_executable(test_fan test_fan.c fan.c)
+add_test(NAME fan COMMAND test_fan)
+add_executable(smart_home main.c light.c fan.c)
